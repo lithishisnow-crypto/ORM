@@ -19,6 +19,7 @@ Execute Django admin and create details for 10 Orders
 # PROGRAM
 # OUTPUT
 Include the screenshot of your admin page.
+<img width="1917" height="1032" alt="image" src="https://github.com/user-attachments/assets/f98086e9-5bac-4d7a-8c86-0c5f3af80cf9" />
 
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
